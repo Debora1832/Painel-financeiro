@@ -1,6 +1,6 @@
 {
   "title": "Estudos do Cristiano — FP de grau superior em Zaragoza",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-11-30",
   "summary": "Curso-alvo: FP de GRAU SUPERIOR (2 anos, 2.000 h, presencial, turno diurno), porque é ensino superior e permite levar Débora e Emanuel como familiares. Opções que combinam com o Cristiano: Sistemas Electrotécnicos y Automatizados, Automatización y Robótica Industrial, Mecatrónica Industrial e Programación de la Producción en Fabricación Mecánica (CNC). Início previsto em setembro de 2028. As datas abaixo são do processo 2026/27; o de 2028/29 sai por volta de junho de 2028.",
   "alerts": [
     "Decisão: trocar FP de grau médio por grau superior. Pela página oficial do Ministério, familiares só acompanham estudante de ensino superior; FP de grau superior entra, grau médio não.",
@@ -378,6 +378,43 @@
         "url": "https://inaem.aragon.es",
         "notes": "Inscrever-se como candidato ao chegar."
       }
+    ]
+  },
+  "rules": {
+    "title": "Mudanças nas regras de imigração",
+    "summary": "PP e Vox somam maioria absoluta após a eleição de 29/11/2026. Até agora nenhuma regra mudou: o governo novo ainda não foi formado e programa de partido não muda lei. As regras de estudante e de familiares estão em decreto (RD 1155/2024), que o governo pode alterar sem votação; a nacionalidade está no Código Civil e só muda por lei.",
+    "items": [
+      {
+        "date": "29/11/2026",
+        "what": "Eleições gerais: PP 132 deputados, PSOE 116, Vox 52. PP e Vox somam maioria absoluta.",
+        "impact": "Nada muda ainda. Programas falam em reunião familiar e arraigo excepcionais, visto por pontos e nacionalidade mais exigente.",
+        "risk": "medio",
+        "status": "Governo em formação; Cortes se instalam em 23/12/2026",
+        "url": "https://elecciones.eldiario.es/generales/congreso/29-noviembre-2026"
+      },
+      {
+        "date": "Programa PP",
+        "what": "Arraigo só como exceção individual; reunião familiar excepcional; cotas de trabalho por setor e visto temporário para procurar emprego.",
+        "impact": "Visto de estudante com família pode ser apertado por decreto. O visto para procurar emprego pode virar alternativa para o Cristiano (CNC).",
+        "risk": "medio",
+        "status": "Proposta",
+        "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/comparar/inmigracion"
+      },
+      {
+        "date": "Programa Vox",
+        "what": "Acabar com o arraigo, revogar as \"vias rápidas\" de nacionalidade sem dizer quais, prioridade nacional em ajudas.",
+        "impact": "Arraigo deixa de ser plano B confiável. Simples presunção do bebê não foi citada; mudaria só por lei.",
+        "risk": "alto",
+        "status": "Proposta",
+        "url": "https://globaliumextranjeria.com/blog/pp-vox-extranjeria-residencia-nacionalidad"
+      }
+    ],
+    "watch": [
+      "Texto do acordo de governo PP e Vox (esperado entre dez/2026 e jan/2027): o que diz sobre estudantes, familiares, arraigo e nacionalidade.",
+      "Qualquer real decreto que altere o RD 1155/2024 (estância por estudos, familiares do estudante, trabalho de 30 h).",
+      "Projeto de lei que mude o Código Civil: art. 17 (nacionalidade de quem nasce na Espanha) e art. 22 (2 anos para ibero-americanos).",
+      "Regras de residência para pais de menor espanhol (familiar de cidadão espanhol).",
+      "Disposições transitórias: se pedidos feitos antes da mudança seguem a regra antiga."
     ]
   }
 }
