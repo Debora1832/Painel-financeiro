@@ -3,6 +3,7 @@
   "updatedAt": "2026-12-03",
   "summary": "Curso-alvo: FP de GRAU SUPERIOR (2 anos, 2.000 h, presencial, turno diurno), porque é ensino superior e permite levar Débora e Emanuel como familiares. Opções que combinam com o Cristiano: Sistemas Electrotécnicos y Automatizados, Automatización y Robótica Industrial, Mecatrónica Industrial e Programación de la Producción en Fabricación Mecánica (CNC). Início previsto em setembro de 2028. As datas abaixo são do processo 2026/27; o de 2028/29 sai por volta de junho de 2028.",
   "alerts": [
+    "Regra em vigor (RD 316/2026, desde 16/04/2026): familiares de espanhol podem pedir a residência já na Espanha e trabalhar de forma provisória enquanto esperam. Bom para o plano do bebê; confirmar com o advogado. O novo governo PP e Vox pode mudar isso por decreto.",
     "Decisão: trocar FP de grau médio por grau superior. Pela página oficial do Ministério, familiares só acompanham estudante de ensino superior; FP de grau superior entra, grau médio não.",
     "Para entrar no grau superior é preciso o ensino médio brasileiro completo (3º ano) homologado como título de Bachiller. Começar a juntar documentos já e pedir no início de 2027.",
     "A carta de admissão em centro público ou concertado só sai no fim de julho; isso não permite pedir o visto antes da chegada em maio. Decidir com o advogado.",
@@ -315,6 +316,22 @@
     {
       "title": "Familiares de estudante podem pedir desde a Espanha — SEM 3/2025 (Máchelin Díaz)",
       "url": "https://machelindiaz.com/pueden-los-familiares-de-estudiantes-solicitar-su-estancia-desde-espana-sem-3-2025/"
+    },
+    {
+      "title": "Reforma do Regulamento de Estrangeria pelo RD 316/2026 (Laboral Social)",
+      "url": "https://www.laboral-social.com/node/30415"
+    },
+    {
+      "title": "RD 316/2026 e o art. 190.6 para estudantes (Consejo de Gestores)",
+      "url": "https://www.consejogestores.org/?p=15107"
+    },
+    {
+      "title": "Consensos e choques na negociação PP e Vox (El Independiente, 02/12/2026)",
+      "url": "https://www.elindependiente.com/espana/2026/12/02/consensos-choques-negociaciones-pp-vox-nuevo-gobierno-feijoo/"
+    },
+    {
+      "title": "Investidura Feijóo e pacto com Vox (Qué!, 03/12/2026)",
+      "url": "https://www.que.es/2026/12/03/investidura-feijoo-vox-pacto/"
     }
   ],
   "jobs": {
@@ -356,7 +373,7 @@
       {
         "title": "Fresador/a CNC — Grupo Adecco (Ejea de los Caballeros)",
         "url": "https://www.trabajos.com/ofertas/1196584462/fresador-a-cnc-ejea-de-los-caballeros-/",
-        "notes": "Vaga real de meio período, contrato indefinido, turnos rotativos. Publicada em 25/10/2026; ainda aberta em 12/11/2026. Fica a ≈75 km de Zaragoza; serve de referência."
+        "notes": "Vaga de meio período, contrato indefinido, turnos rotativos. Publicada em 25/10/2026; aberta em 12/11/2026, não foi possível reconfirmar em 03/12/2026. Fica a ≈75 km de Zaragoza; serve de referência."
       },
       {
         "title": "Indeed — Eletricista em Zaragoza",
@@ -382,15 +399,23 @@
   },
   "rules": {
     "title": "Mudanças nas regras de imigração",
-    "summary": "PP e Vox somam maioria absoluta após a eleição de 29/11/2026. Até agora nenhuma regra mudou: o governo novo ainda não foi formado e programa de partido não muda lei. As regras de estudante e de familiares estão em decreto (RD 1155/2024), que o governo pode alterar sem votação; a nacionalidade está no Código Civil e só muda por lei.",
+    "summary": "PP e Vox somam maioria absoluta após a eleição de 29/11/2026. Desde a eleição nenhuma regra mudou: o governo novo ainda não foi formado e não há texto de acordo. A última mudança em vigor é o RD 316/2026 (abril de 2026), que facilitou alguns trâmites. As regras de estudante e de familiares estão em decreto (RD 1155/2024), que o governo pode alterar sem votação; a nacionalidade está no Código Civil e só muda por lei.",
     "items": [
       {
         "date": "29/11/2026",
         "what": "Eleições gerais: PP 132 deputados, PSOE 116, Vox 52. PP e Vox somam maioria absoluta.",
-        "impact": "Nada muda ainda. Programas falam em reunião familiar e arraigo excepcionais, visto por pontos e nacionalidade mais exigente.",
+        "impact": "Nada muda ainda. Em 02/12 as negociações PP e Vox nem tinham começado formalmente. Os pontos comuns citados são contra regularizações em massa e por uma reforma da Lei de Estrangeria, sem detalhes.",
         "risk": "medio",
-        "status": "Governo em formação; Cortes se instalam em 23/12/2026",
+        "status": "Governo em formação. Mesa do Congresso até 23/12/2026; investidura prevista para o início de janeiro de 2027",
         "url": "https://elecciones.eldiario.es/generales/congreso/29-noviembre-2026"
+      },
+      {
+        "date": "16/04/2026",
+        "what": "RD 316/2026 alterou o RD 1155/2024. Familiares de cidadão espanhol podem pedir a autorização já na Espanha (art. 97), com autorização provisória para residir e trabalhar depois da admissão do pedido. Quem pede, no prazo, a troca da estância por estudos para residência e trabalho mantém a autorização válida até a resposta (art. 190.6).",
+        "impact": "Bom para o plano: depois do bebê, os pais poderiam pedir a residência sem sair da Espanha e trabalhar enquanto esperam. Confirmar com o advogado se vale para pais de menor espanhol. Este é o texto que um novo governo pode mudar por decreto.",
+        "risk": "baixo",
+        "status": "Em vigor desde 16/04/2026",
+        "url": "https://www.laboral-social.com/node/30415"
       },
       {
         "date": "Programa PP",
@@ -413,15 +438,17 @@
         "what": "Conferido: a residência dos pais de um bebê espanhol não é arraigo familiar. Desde o RD 1155/2024 é a autorização de familiar de cidadão espanhol (arts. 93 a 98). O arraigo familiar ficou só para pais de menor de outro país da UE. Nenhuma proposta cita a simples presunção (art. 17 do Código Civil).",
         "impact": "A proposta do Vox de acabar com o arraigo não atinge diretamente o plano. O risco é um decreto endurecer a residência de familiar de espanhol ou uma lei mudar o art. 17.",
         "risk": "baixo",
-        "status": "Sem proposta específica; PP e Vox negociam o acordo de governo, com meta de investidura até 6/1/2027",
-        "url": "https://guiaextranjeros.es/arraigo-familiar/"
+        "status": "Sem proposta específica. Em 03/12 PP e Vox ainda não tinham marcado reunião de negociação; Vox quer acordo antes do fim do ano e Feijóo quer a investidura antes de 6/1/2027",
+        "url": "https://www.que.es/2026/12/03/investidura-feijoo-vox-pacto/"
       }
     ],
     "watch": [
-      "Texto do acordo de governo PP e Vox (esperado entre dez/2026 e jan/2027): o que diz sobre estudantes, familiares, arraigo e nacionalidade.",
-      "Qualquer real decreto que altere o RD 1155/2024 (estância por estudos, familiares do estudante, trabalho de 30 h).",
+      "Eleição da Mesa do Congresso (até 23/12/2026) e data da investidura de Feijóo.",
+      "Texto do acordo de governo PP e Vox (Vox quer fechar antes do fim de 2026): o que diz sobre estudantes, familiares, arraigo e nacionalidade.",
+      "Qualquer real decreto que altere o RD 1155/2024 ou desfaça o RD 316/2026 (estância por estudos, familiares do estudante, trabalho de 30 h, familiar de espanhol).",
       "Projeto de lei que mude o Código Civil: art. 17 (nacionalidade de quem nasce na Espanha) e art. 22 (2 anos para ibero-americanos).",
       "Residência de familiar de cidadão espanhol (arts. 93 a 98 do RD 1155/2024): qualquer mudança nos requisitos para pais de menor espanhol.",
+      "Visto por pontos ou visto para procurar emprego proposto pelo PP: pode virar alternativa para o Cristiano.",
       "Disposições transitórias: se pedidos feitos antes da mudança seguem a regra antiga."
     ]
   }
