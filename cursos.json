@@ -1,6 +1,6 @@
 {
   "title": "Estudos do Cristiano — FP de grau superior em Zaragoza",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-03",
   "summary": "Curso-alvo: FP de GRAU SUPERIOR (2 anos, 2.000 h, presencial, turno diurno), porque é ensino superior e permite levar Débora e Emanuel como familiares. Opções que combinam com o Cristiano: Sistemas Electrotécnicos y Automatizados, Automatización y Robótica Industrial, Mecatrónica Industrial e Programación de la Producción en Fabricación Mecánica (CNC). Início previsto em setembro de 2028. As datas abaixo são do processo 2026/27; o de 2028/29 sai por volta de junho de 2028.",
   "alerts": [
     "Decisão: trocar FP de grau médio por grau superior. Pela página oficial do Ministério, familiares só acompanham estudante de ensino superior; FP de grau superior entra, grau médio não.",
@@ -407,13 +407,21 @@
         "risk": "alto",
         "status": "Proposta",
         "url": "https://globaliumextranjeria.com/blog/pp-vox-extranjeria-residencia-nacionalidad"
+      },
+      {
+        "date": "03/12/2026",
+        "what": "Conferido: a residência dos pais de um bebê espanhol não é arraigo familiar. Desde o RD 1155/2024 é a autorização de familiar de cidadão espanhol (arts. 93 a 98). O arraigo familiar ficou só para pais de menor de outro país da UE. Nenhuma proposta cita a simples presunção (art. 17 do Código Civil).",
+        "impact": "A proposta do Vox de acabar com o arraigo não atinge diretamente o plano. O risco é um decreto endurecer a residência de familiar de espanhol ou uma lei mudar o art. 17.",
+        "risk": "baixo",
+        "status": "Sem proposta específica; PP e Vox negociam o acordo de governo, com meta de investidura até 6/1/2027",
+        "url": "https://guiaextranjeros.es/arraigo-familiar/"
       }
     ],
     "watch": [
       "Texto do acordo de governo PP e Vox (esperado entre dez/2026 e jan/2027): o que diz sobre estudantes, familiares, arraigo e nacionalidade.",
       "Qualquer real decreto que altere o RD 1155/2024 (estância por estudos, familiares do estudante, trabalho de 30 h).",
       "Projeto de lei que mude o Código Civil: art. 17 (nacionalidade de quem nasce na Espanha) e art. 22 (2 anos para ibero-americanos).",
-      "Regras de residência para pais de menor espanhol (familiar de cidadão espanhol).",
+      "Residência de familiar de cidadão espanhol (arts. 93 a 98 do RD 1155/2024): qualquer mudança nos requisitos para pais de menor espanhol.",
       "Disposições transitórias: se pedidos feitos antes da mudança seguem a regra antiga."
     ]
   }
